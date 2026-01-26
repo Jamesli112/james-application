@@ -1,4 +1,6 @@
 #James Li - Data Developer Barnacles Challenge
 
+In this repository is a Jupyter Notebook of my progression, and also the final code. 
+
 The subtask I decided to tackle was computing the amount of barnacles in the frame using hsv detection in cv2, by detecting a green frame, cropping it, and then detecting white contours. Based on the performance, I saw it calculate ~60-70% of the barnacles, which is not great for what the researchers are trying to do. Additionally, the frame detector I had did not detect the inner most frame, instead fixing itself on the outer frame. Trying to get the 2nd largest frame, it would locate some random area with green. Because of this, I decided to add some code that appends a coordinate to a txt file, readable by a CNN like YOLO to create object detection model to detect barnacles. I think both a CNN and computer vision are difficult to get 100% accuracy, because there is just too much variety in how a barnacle can look. 
 Coming into this challenge, I had limited experience in computer vision and deep learning, so everything I did I learned. Everything I learned by doing this excited me. I saw the connection between everything I was learning in probability with computer science, and also it felt so interesting to learn about how computers are able to "learn," and how to enable this "learning."
